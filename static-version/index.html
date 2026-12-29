@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primedale Properties</title>
+<meta name="description" content="Off-plan homes and investment property across Dubai, with flexible developer payment plans and support from first call to handover.">
+<!-- Demo only: remove this line when the real site goes live -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#launches">Skip to projects</a>
+
+<header class="top">
+  <a class="logo" href="#home"><img src="images/logo.svg" alt="" width="34" height="34">Primedale Properties</a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#launches">New launches</a>
+    <a href="#plans">Payment plans</a>
+    <a href="#services">Services</a>
+    <a href="#invest">Invest</a>
+    <a class="btn" href="#contact">Book a consultation</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img class="heroimg" src="images/hero.jpg" alt="Dubai skyline at sunrise with the Burj Khalifa at its centre" fetchpriority="high">
+  <div class="herotext">
+    <h1>Own a new home in Dubai before it is built</h1>
+    <p>Off-plan apartments, townhouses and villas at launch prices, paid in stages while construction is under way.</p>
+  </div>
+  <form class="search" id="herosearch" aria-label="Find a project">
+    <label>Area<select id="h-area"></select></label>
+    <label>Property type<select id="h-type"></select></label>
+    <label>Budget<select id="h-budget"></select></label>
+    <button class="btn">Show projects</button>
+  </form>
+</section>
+
+<section class="band" id="launches">
+  <div class="head">
+    <h2>Newly launched projects</h2>
+    <p>Sample listings for this preview. Names, prices and dates are illustrative.</p>
+  </div>
+  <form class="filters" id="filters" aria-label="Filter projects">
+    <label>Area<select id="f-area"></select></label>
+    <label>Property type<select id="f-type"></select></label>
+    <label>Budget<select id="f-budget"></select></label>
+    <label>Show prices in<select id="f-cur"><option>AED</option><option>USD</option></select></label>
+    <output id="count" aria-live="polite"></output>
+  </form>
+  <div class="grid" id="cards"></div>
+  <noscript>Please turn on JavaScript to see our projects.</noscript>
+</section>
+
+<section class="band deep" id="plans">
+  <div class="head">
+    <h2>See what you would pay, and when</h2>
+    <p>Developers let you spread the price of an off-plan home. Set a price and a plan to see the stages.</p>
+  </div>
+  <div class="calc">
+    <form id="calc">
+      <label for="price">Property price <output id="priceout"></output></label>
+      <input type="range" id="price" min="600000" max="10000000" step="50000" value="1850000">
+      <label for="months">Time until handover <output id="monthsout"></output></label>
+      <input type="range" id="months" min="12" max="48" step="3" value="30">
+      <fieldset><legend>Payment plan</legend><div id="planopts" class="opts"></div></fieldset>
+    </form>
+    <div class="result" aria-live="polite">
+      <p class="big"><strong id="monthly"></strong><span>a month during construction, on average</span></p>
+      <div id="stages"></div>
+      <p class="note" id="fee"></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="split">
+    <figure><img src="images/interior.jpg" alt="Bright open-plan living room and kitchen" loading="lazy"></figure>
+    <div>
+      <h2>One team from shortlist to keys</h2>
+      <p class="lead">Buying off-plan means choosing a home from drawings and signing with a developer you may never have met. We stay with you through each step.</p>
+      <ol class="steps">
+        <li><h3>Consultation</h3><p>We talk through your budget, your timing and whether you want to live in the home, let it or resell.</p></li>
+        <li><h3>Selection</h3><p>You get a shortlist with floor plans, locations and payment terms side by side.</p></li>
+        <li><h3>Booking</h3><p>We reserve your unit, check the paperwork with you and arrange the first payment to the developer.</p></li>
+        <li><h3>Purchase and handover</h3><p>We follow up on the sales agreement, registration, instalment dates and final inspection.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="invest" id="invest">
+  <img src="images/downtown.jpg" alt="Burj Khalifa seen from below through palm trees" loading="lazy">
+  <div>
+    <h2>Invest with leading UAE developers</h2>
+    <p class="lead">We match investors with developers’ new releases, from single apartments to several units in one building.</p>
+    <dl>
+      <div><dt>Early access</dt><dd>Exclusive offers on new projects, while the widest choice of units is still open.</dd></div>
+      <div><dt>Less capital up front</dt><dd>Stage payments let you secure a unit with a deposit and pay the rest over time.</dd></div>
+      <div><dt>Foreign ownership</dt><dd>Buyers of any nationality can own freehold property in Dubai’s designated areas.</dd></div>
+      <div><dt>Plain advice on risk</dt><dd>Prices and rents can fall and completion can slip. We cover both before you commit.</dd></div>
+    </dl>
+    <a class="btn" href="#contact">Talk to us about investing</a>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="faq">
+    <h2>Questions buyers ask first</h2>
+    <div>
+      <details open><summary>What does off-plan mean?</summary><p>You buy directly from the developer before the building is finished, often before work starts. You pay in stages and receive the home at handover.</p></details>
+      <details><summary>How is my money protected?</summary><p>Dubai law requires developers selling off-plan to hold buyers’ payments in a regulated escrow account for that project. We show you the project’s registration before you pay.</p></details>
+      <details><summary>Can I buy if I live outside the UAE?</summary><p>Yes. Non-residents can buy in designated freehold areas, and much of the process can be completed remotely.</p></details>
+      <details><summary>What costs come on top of the price?</summary><p>The main one is the Dubai Land Department registration fee, set at 4% of the price, plus administration charges. Some developers cover part of it as a launch offer. After handover you pay annual service charges.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="band">
+    <div>
+      <h2>Book a free consultation</h2>
+      <p class="lead">Tell us what you are looking for and an adviser will call you back.</p>
+      <address>
+        <a href="tel:+97145550100">+971 4 555 0100</a>
+        <a href="mailto:hello@primedale.example">hello@primedale.example</a>
+        <span>Business Bay, Dubai</span>
+      </address>
+      <p class="note">Sample contact details, to be replaced with yours.</p>
+    </div>
+    <form id="enquiry">
+      <label>Full name<input id="name" name="name" autocomplete="name" required></label>
+      <label>Phone or WhatsApp<input id="phone" name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label>I am interested in<select id="interest" name="interest"></select></label>
+      <label class="wide">Anything else we should know?<textarea id="message" name="message" rows="3"></textarea></label>
+      <button class="btn wide">Request a call</button>
+      <p id="sent" class="wide" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <a class="logo" href="#home"><img src="images/logo.svg" alt="" width="34" height="34">Primedale Properties</a>
+  <nav aria-label="Footer"><a href="#launches">New launches</a><a href="#plans">Payment plans</a><a href="#services">Services</a><a href="#invest">Invest</a><a href="#faq">Questions</a></nav>
+  <p>Website preview. Licence and advertising permit numbers will appear here. Figures are estimates, not financial advice. Photos from Unsplash.</p>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-name"><div id="detailbody"></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
